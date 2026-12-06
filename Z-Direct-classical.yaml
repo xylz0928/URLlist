@@ -210,6 +210,9 @@ payload:
  - 'DOMAIN-SUFFIX,teams.cloud.microsoft'
  - 'DOMAIN-SUFFIX,cloud.microsoft'
 
+# misc
+ - 'DOMAIN-SUFFIX,zyshare.top'
+
  - 'PROCESS-NAME,tailscaled'
 
  - 'DST-PORT,11010'
