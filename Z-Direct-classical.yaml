@@ -212,6 +212,7 @@ payload:
 
 # misc
  - 'DOMAIN-SUFFIX,zyshare.top'
+ - 'DOMAIN-SUFFIX,r2049.cn'
 
  - 'PROCESS-NAME,tailscaled'
 
